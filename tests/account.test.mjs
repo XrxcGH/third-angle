@@ -46,7 +46,7 @@ test('email validation rejects the obvious and accepts the awkward', () => {
     assert.ok(auth.emailProblem(bad), `accepted ${JSON.stringify(bad)}`);
   }
   for (const ok of [
-    'ericjamesdean1@gmail.com',
+    'someone42@example.net',
     'first.last+tag@sub.example.co.uk',
     "o'brien@example.org",
   ]) {
